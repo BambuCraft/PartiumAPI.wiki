@@ -1,3 +1,30 @@
+= Asset management
+
+== Resource packs (for new Parts)
+The main way to add new parts is via resource packs.
+Currently animations are not implemented
+The Folder structure looks like this:
+[source,erlang]
+resourcepack(.zip)/
+├─ assets/
+│  └─ namespace/
+│     ├─ geo/
+│     │  └─ partium/
+│     │     └─ % place your .geo.json files here
+│     ├─ textures/
+│     │  └─ partium/
+│     │     └─ % place your .png files here>
+│     └─ animations/
+│        └─ partium/
+│           └─ % place your .animation.json files here
+└─ pack.mcmeta
+
+== Global resources
+
+If you want to have global resources you can use the
+https://modrinth.com/mod/paxi[Paxi] mod.
+
+
 = Create Custom Parts
 
 Creating custom parts is quite simple, you will need Blockbench with the Geckolib addon.
