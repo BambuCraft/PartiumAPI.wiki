@@ -45,8 +45,8 @@ root: blade
 
 === Emitter
 
+[%hardbreaks]
 root: emitter
-
 provides: joint_blade
 
 This is special, in `joint_blade` you can create new groups. These groups are numbered and function as a way to attach multiple blades, this will be useful for lightsabers.
@@ -56,8 +56,8 @@ image::https://github.com/user-attachments/assets/0a772910-02b4-4f62-84b5-737740
 
 === Grip
 
+[%hardbreaks]
 root: grip
-
 provides: joint_emitter, joint_pommel, (joint_guard)
 
 image::https://github.com/user-attachments/assets/7e048ef5-a4d2-4732-a40e-767dfeeb34c3[Grip,361,265]
