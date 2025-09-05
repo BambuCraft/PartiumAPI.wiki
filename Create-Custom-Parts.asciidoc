@@ -12,11 +12,11 @@ To specify the pivot point of your model create a new empty group and call it li
 
 Different models do have different joints they can provide.
 
-
-== Blade
+== Parts
+=== Blade
 root: blade
 
-== Emitter
+=== Emitter
 
 root: emitter
 
@@ -27,7 +27,7 @@ This is special, in `joint_blade` you can create new groups. These groups are nu
 image::https://github.com/user-attachments/assets/0a772910-02b4-4f62-84b5-7377405c7d8c[Emitter,312,211]
 
 
-== Grip
+=== Grip
 
 root: grip
 
@@ -36,5 +36,5 @@ provides: joint_emitter, joint_pommel, (joint_guard)
 image::https://github.com/user-attachments/assets/7e048ef5-a4d2-4732-a40e-767dfeeb34c3[Grip,361,265]
 
 
-== Pommel
+=== Pommel
 root: pommel
