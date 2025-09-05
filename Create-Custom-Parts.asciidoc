@@ -6,18 +6,18 @@ Currently animations are not implemented
 The Folder structure looks like this:
 [source,erlang]
 resourcepack/
-├─ assets/
-│  └─ namespace/
-│     ├─ geo/
-│     │  └─ partium/
-│     │     └─ % place your .geo.json files here
-│     ├─ textures/
-│     │  └─ partium/
-│     │     └─ % place your .png files here>
-│     └─ animations/
-│        └─ partium/
-│           └─ % place your .animation.json files here
-└─ pack.mcmeta
+ ├─ assets/
+ │   └─ namespace/
+ │       ├─ geo/
+ │       │  └─ partium/
+ │       │      └─ % place your .geo.json files here
+ │       ├─ textures/
+ │       │  └─ partium/
+ │       │      └─ % place your .png files here>
+ │       └─ animations/
+ │           └─ partium/
+ │           └─ % place your .animation.json files here
+ └─ pack.mcmeta
 
 == Global resources
 
