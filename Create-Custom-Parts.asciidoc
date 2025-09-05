@@ -16,7 +16,7 @@ resourcepack/
  │       │      └─ % place your .png files here>
  │       └─ animations/
  │           └─ partium/
- │           └─ % place your .animation.json files here
+ │               └─ % place your .animation.json files here
  └─ pack.mcmeta
 
 == Global resources
