@@ -4,9 +4,9 @@ Creating custom parts is quite simple, you will need Blockbench with the Geckoli
 
 Than you can create a new Entity and model your part.
 
-To connect it to other parts you will need to add new, empty groups.
+To connect it to other parts you will need to add new empty groups, they will function as joints or points of attachments.
 
-if you want something to connect there you have to prefix the part name with `joint_`. For example `joint_emitter` will set the location where a `emitter` can be placed.
+If you want something to connect there you have to prefix the parts name with `joint_`. For example `joint_emitter` will set the location where a `emitter` can be placed.
 
 To specify the pivot point of your model create a new empty group and call it like your part (eg. `emitter`).
 
