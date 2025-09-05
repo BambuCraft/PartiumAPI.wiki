@@ -2,4 +2,33 @@
 
 image::https://github.com/user-attachments/assets/1947c6cb-4065-4afc-8bb9-13c8ff85f404[Partium Wiki,512,157,align="center"]
 
-Currently the Wiki is incomplete
+{empty}
+{empty}
+{empty}
+
+*Note*
+The wiki is currently unfinished
+
+== Quickstart
+
+With the "Partium test resources" resourcepack enabled you can use this command:
+[source,json5]
+"/give @p partium:sword[partium:parts={
+  "blades": {
+    "primary":{ "scale":8.75, "model":"partium:test_blade"}
+  },
+  "grip":{
+    "model":"partium:test_grip"
+  },
+  "pommel":{
+    "model":"partium:test_pommel", "scale":0.75f
+  },
+  "emitter":{
+    "model":"partium:test_emitter", "scale":0.75f
+  },
+  "guard":{
+    "model":"partium:test_guard", "scale":0.75f
+  }
+}]"
+
+to give you a test sword
