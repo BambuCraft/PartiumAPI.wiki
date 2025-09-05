@@ -5,7 +5,7 @@ The main way to add new parts is via resource packs.
 Currently animations are not implemented
 The Folder structure looks like this:
 [source,erlang]
-resourcepack(.zip)/
+resourcepack/
 ├─ assets/
 │  └─ namespace/
 │     ├─ geo/
