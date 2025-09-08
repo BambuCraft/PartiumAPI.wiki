@@ -1,7 +1,9 @@
 = Using partium:sword
+
 If you want to use partium:sword to display your parts just follow the steps of https://github.com/BambuCraft/PartiumAPI/wiki/Create-Custom-Parts[Create-Custom-Parts] but instead of creating a resource pack you can add your parts to the assets folder of your mod 
 
 = Custom Item
+
 You will also need to put your assets in the assets folder structure that is provided here: https://github.com/BambuCraft/PartiumAPI/wiki/Create-Custom-Parts[Create-Custom-Parts].
 Than you can implement the https://github.com/BambuCraft/PartiumAPI/blob/e30a74879cddc97a7cee7a7958a428da39abceff/common/src/main/java/de/abq/partium/common/item/IPartiumItem.java[`IPartiumItem`] interface in your item. You will also need to add https://github.com/BambuCraft/PartiumAPI/blob/e30a74879cddc97a7cee7a7958a428da39abceff/common/src/main/java/de/abq/partium/common/data_components/PartiumDataComponents.java[`PartiumDataComponents.SWORD_PARTS`] and https://github.com/BambuCraft/PartiumAPI/blob/e30a74879cddc97a7cee7a7958a428da39abceff/common/src/main/java/de/abq/partium/common/data_components/PartsComponents.java[`PartsComponents.DEFAULT`] to your items properties.
 
