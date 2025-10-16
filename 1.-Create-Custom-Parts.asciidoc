@@ -49,7 +49,7 @@ root: blade
 root: emitter
 provides: joint_blade
 
-This is special, in `joint_blade` you can create new groups. These groups are numbered and function as a way to attach multiple blades, this will be useful for lightsabers.
+This is special, in `joint_blade` you can create new groups. These groups are numbered and function as a way to attach multiple blades, this will be useful for lightsabers.Theoretically you could call the blades what ever, but I made up the convention that you number them so its easier to add properties to them and connect to other components. 
 
 image::https://github.com/user-attachments/assets/0a772910-02b4-4f62-84b5-7377405c7d8c[Emitter,312,211]
 
